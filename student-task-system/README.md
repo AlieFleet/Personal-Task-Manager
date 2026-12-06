@@ -1,8 +1,8 @@
 # FocusTime – Student Task Web App
 
-**Course:** SSE3308 – Web Application Development
-**Live site:** https://personal-task-manager-five-rust.vercel.app/
-\**Repository:** https://github.com/AlieFleet/Personal-Task-Manager
+- **Course:** SSE3308 – Web Application Development
+- **Live site:** https://personal-task-manager-five-rust.vercel.app/
+- **Repository:** https://github.com/AlieFleet/Personal-Task-Manager
 
 A secure, serverless task management app. Students register, log in, and manage their own tasks. Task and profile writes run on trusted server functions, so the browser cannot bypass the business rules. Calendar schedules are stored per user in browser storage and can be exported as `.ics` files.
 
